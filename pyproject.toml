@@ -1,7 +1,7 @@
 [project]
 name = "oomfs"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0"
+description = "stupid script that pings all ur oomfs on bsky dot app"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
